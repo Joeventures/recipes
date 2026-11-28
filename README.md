@@ -21,3 +21,4 @@
 19. [Sweet Tea Brined Roast Chicken](sweet_tea_brined_roast_chicken.md)
 20. [Schmaltz Chicken Stir-Fry](schmaltz_chicken_stir_fry.md)
 21. [Homemade Hamburger Helper](homemade_hamburger_helper.md)
+22. [Southern Style Green Beans Without Pork](green_beans.md)
